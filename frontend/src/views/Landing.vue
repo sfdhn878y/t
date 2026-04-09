@@ -51,7 +51,7 @@ export default {
   min-height: 100vh;
   width: 100%;
   background-color: #f8fafc;
-  color: #1f2933;
+  color: #1e3a8a;
   font-family: Arial, Helvetica, sans-serif;
   display: flex;
   flex-direction: column;
